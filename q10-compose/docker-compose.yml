@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  redis:
+    image: redis
+  flask:
+    build: .
+    ports:
+      - "5005:5000"
+    depends_on:
+      - redis
